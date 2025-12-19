@@ -1,7 +1,7 @@
 <!-- Typing SVG - inspired by awesome-github-profile-readme -->
 <p align="center">
   <a href="https://github.com/xrl111">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=22C55E&center=true&vCenter=true&width=700&lines=Lecturer+%40+FPT+Polytechnic+College;Junior+Backend+Developer+(Node.js%2C+NestJS);Anime+%26+Manga+%26+Gaming+Enthusiast;Always+grinding+XP+in+code+and+life+✨" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?size=24&duration=2500&pause=800&color=22C55E&center=true&vCenter=true&width=700&lines=Lecturer+@+FPT+Polytechnic+College;Junior+Backend+Developer+(Node.js%2C+NestJS);Anime+%26+Manga+%26+Gaming+Enthusiast;Always+learning+new+things+in+code" alt="Typing SVG" />
   </a>
 </p>
 
